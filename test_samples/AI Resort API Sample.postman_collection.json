@@ -1,0 +1,201 @@
+{
+  "info": {
+    "_postman_id": "2c39c3dc-d8a5-44dc-b461-337d0f57e6c5",
+    "name": "AI Resort API Sample",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "9210205"
+  },
+  "item": [
+    {
+      "name": "sample",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"message\": \"What is the meaning of life?\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:5000/chat",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "5000",
+          "path": [
+            "chat"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "sample 1",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"message\": \"How much for a presidential room for 3 people?\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:5000/chat",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "5000",
+              "path": [
+                "chat"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "content-length",
+              "value": "92"
+            },
+            {
+              "key": "date",
+              "value": "Sun, 15 Mar 2026 09:04:23 GMT"
+            },
+            {
+              "key": "server",
+              "value": "hypercorn-h11"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"agent\": \"ROOMS\",\n    \"reply\": \"A Presidential room for 3 people would be **15,000 per night**.\"\n}"
+        },
+        {
+          "name": "sample 2",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"message\": \"What rooms are available?\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:5000/chat",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "5000",
+              "path": [
+                "chat"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "content-length",
+              "value": "323"
+            },
+            {
+              "key": "date",
+              "value": "Sun, 15 Mar 2026 09:10:42 GMT"
+            },
+            {
+              "key": "server",
+              "value": "hypercorn-h11"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"agent\": \"ROOMS\",\n    \"reply\": \"We have the following room types available:\\n\\n*   **Standard Room:** 5000 per night\\n*   **Deluxe Room:** 7500 per night\\n*   **Presidential Suite:** 15000 per night\\n\\nAll rooms have a maximum capacity of 5 people. An additional person beyond that limit will incur a charge of 1000 per night.\"\n}"
+        },
+        {
+          "name": "sample 3",
+          "originalRequest": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"message\": \"I want to buy a burger for 2 people\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://127.0.0.1:5000/chat",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "5000",
+              "path": [
+                "chat"
+              ]
+            }
+          },
+          "status": "OK",
+          "code": 200,
+          "_postman_previewlanguage": null,
+          "header": [
+            {
+              "key": "content-type",
+              "value": "application/json"
+            },
+            {
+              "key": "content-length",
+              "value": "86"
+            },
+            {
+              "key": "date",
+              "value": "Sun, 15 Mar 2026 09:11:16 GMT"
+            },
+            {
+              "key": "server",
+              "value": "hypercorn-h11"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n    \"agent\": \"FOOD\",\n    \"reply\": \"For two people, two burgers would cost a total of **500**.\"\n}"
+        }
+      ]
+    }
+  ]
+}
